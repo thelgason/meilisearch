@@ -119,6 +119,7 @@ make_locale!(
     (Hr, "hr") => (Hrv, "hrv"),
     (Hu, "hu") => (Hun, "hun"),
     (Hy, "hy") => (Hye, "hye"),
+    (Is, "is") => (Isl, "isl"),
     (Id, "id") => (Ind, "ind"),
     (It, "it") => (Ita, "ita"),
     (Jv, "jv") => (Jav, "jav"),
